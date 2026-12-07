@@ -18,7 +18,7 @@ The lab simulates a school campus environment divided into four isolated network
 All four networks connect through a central Alpine Linux router configured with IP forwarding and an `iptables` firewall.
 
 ### Network Architecture
-
+```mermaid
 
 flowchart TD
     S["Student Client<br/>10.10.10.10"]
@@ -51,7 +51,7 @@ flowchart TD
     SVS --- P
 
     W -->|Backend HTTP| J
-
+```
 
 ## 2. Security Policies
 
